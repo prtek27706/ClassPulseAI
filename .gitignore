@@ -12,3 +12,8 @@ __pycache__/
 
 # VS Code
 .vscode/
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
